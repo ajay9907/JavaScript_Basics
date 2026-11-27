@@ -32,6 +32,7 @@ console.log(a,b);
 
 let wheather=null
 console.log(wheather);
+console.log(typeof wheather)// in java script always null is nothing but object whenever we check its types
 
 //symbol it is creating uniqe value
 
