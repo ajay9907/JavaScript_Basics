@@ -4,7 +4,7 @@
 let num=12;
 let num2=23.55;
 console.log(num);
-console.log(num2);
+console.log(typeof num2);
 
 //String 
 let Fname="Ajay";
