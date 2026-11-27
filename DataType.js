@@ -55,7 +55,7 @@ let user={
      age:22,
      category:"general"  
 };
-
+console.log(users);
 // function in java script we can store in variable 
 
 function add(){
