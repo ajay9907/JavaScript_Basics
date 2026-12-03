@@ -55,3 +55,10 @@ let string=`      Hello , how are you Ajay    `;
 // console.log(string.replaceAll());
 
  
+const user="    Nagesh     ";
+console.log(user.trim());
+
+
+let names= 'Ajay , Umesh , Nagesh , Sanskar';
+console.log(names.split(","));
+
