@@ -38,7 +38,16 @@ for(let i=0;i<num.length;i++){
 }
 console.log("Large Elements :"+large);
 
+//smallest number in the same array
 
+let a=[332,43,21,44,3,21,344,32,34,32,4,5,55,7,-8,0];
+let small=a[0];
+for(let i=0;i<a.length;i++){
+if(a[i]<small){
+small=a[i];
+}
+}
+console.log("Small number in array:"+small);
 
 
 
