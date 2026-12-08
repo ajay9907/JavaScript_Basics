@@ -42,7 +42,7 @@ console.log("Large Elements :"+large);
 
 let a=[332,43,21,44,3,21,344,32,34,32,4,5,55,7,-8,0];
 let small=a[0];
-for(let i=0;i<a.length;i++){
+for(let i=0;i<i.length;i++){
 if(a[i]<small){
 small=a[i];
 }
