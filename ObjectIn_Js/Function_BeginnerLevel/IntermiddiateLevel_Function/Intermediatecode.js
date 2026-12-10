@@ -42,3 +42,14 @@ sum+=n;
 console.log(sum);
 }
 calSum(20,32,45,32,12,75);
+
+// Create a recursive function to calculate the factorial of a number.
+function factorial(num){
+    if(num===1){
+return 1;
+
+}
+return num*factorial(num-1);
+    }
+    console.log(factorial(4));
+
